@@ -1,0 +1,8 @@
+node_modules/
+.svelte-kit/
+build/
+.env
+*.log
+test-results/
+playwright-report/
+screenshots/
